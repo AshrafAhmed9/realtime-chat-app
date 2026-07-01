@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# expo
+.expo/
+dist/
+web-build/
+*.orig.*
+
+# env & secrets
+.env
+*.backup
+
+# os / editor
+.DS_Store
+*.log
