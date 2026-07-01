@@ -32,7 +32,10 @@ export default function App() {
     socket.on("history", (msgs) => setMessages(msgs));
     socket.on("message", (m) => setMessages((prev) => [...prev, m]));
     socket.on("system", (t) =>
-      setMessages((prev) => [...prev, { id: `sys-${Date.now()}`, system: true, text: t }])
+      setMessages((prev) => [
+        ...prev,
+        { id: `sys-${Date.now()}-${Math.random().toString(36).slice(2)}`, system: true, text: t },
+      ])
     );
     socket.on("users", (count) => setOnline(count));
     socket.on("typing", (u) => setTypingUser(u));
