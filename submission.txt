@@ -1,0 +1,33 @@
+Real-Time Chat App — Internship Assignment Submission
+Ashraf Ahmed
+
+GitHub repository:
+https://github.com/AshrafAhmed9/realtime-chat-app
+
+Live backend (health check):
+https://realtime-chat-app-foym.onrender.com/health
+
+Deliverables in this folder:
+- APK file (Android, installable) — realtime-chat.apk
+- Screen recording demo (login, real-time messaging, typing indicator,
+  timestamps, online count, and network-drop auto-reconnect)
+
+Tech stack:
+- Frontend: React Native (Expo), socket.io-client
+- Backend: Node.js, Express, Socket.io  (deployed on Render)
+
+Features:
+- Real-time messaging via Socket.io (send & receive)
+- Dummy username login
+- Message timestamps
+- Typing indicator + live online-user count
+- Join/leave system messages
+- Own-vs-other message styling
+- Server-side input validation
+- Auto-reconnect on network drop with live connection status
+
+Note: The backend runs on Render's free tier, which sleeps after ~15 min
+idle. The first request may take ~30-50s to wake the server; the app's
+connection banner handles this gracefully. Subsequent messages are instant.
+
+Full setup instructions and design notes are in the repo README.
